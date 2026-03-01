@@ -1,0 +1,19 @@
+example-lua-bindings
+====================
+
+Example project for creating bindings between Lua and C/C++.
+
+Author:  Giovanni Santini
+Mail:    giovanni.santini@proton.me
+License: MIT
+
+
+Usage
+-----
+
+    cmake -Bbuild && cmake --build build && ./build/main
+
+
+Special thanks to:
+
+    https://www.codingwiththomas.com/blog/a-lua-c-api-cheat-sheet
